@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261020a" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261218d" />
   <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;text y=%22.9em%22 font-size=%2290%22&gt;🧭&lt;/text&gt;&lt;/svg&gt;" />
 
   <!-- ============================================================
@@ -88,41 +88,37 @@
     <header class="intro">
       <div class="intro__text intro__head">
         <!-- EDIT: your name -->
-        <h1 class="name">Hangxing Zhang <span class="pronouns">(she/her)</span></h1>
+        <h1 class="name">Hangxing Zhang <span class="name__secondary">| <span lang="zh-CN">张行行</span> <span class="pronouns">(she/hers)</span></span></h1>
         <!-- EDIT: short bio. Who you are, where you work, then research interests. -->
         <p>
-          I am a senior undergraduate student in Computer Science at
-          <a href="https://www.shanghaitech.edu.cn/eng/" target="_blank" rel="noopener">ShanghaiTech University</a>.
-          I am currently a research intern at
-          <a href="https://cdfg.mit.edu/" target="_blank" rel="noopener">MIT CSAIL</a>, advised by
-          <a href="https://cdfg.mit.edu/wojciech" target="_blank" rel="noopener">Prof. Wojciech Matusik</a>,
-          and at Harvard SEAS, advised by
+          I am a senior undergraduate student in Computer Science (AI Honors Program) at
+          <a href="https://www.shanghaitech.edu.cn/eng/" target="_blank" rel="noopener">ShanghaiTech University</a>
+          and a research intern at <a href="https://instadapt.com/" target="_blank" rel="noopener">InstAdapt</a>.
+          I previously interned at <a href="https://cdfg.mit.edu/" target="_blank" rel="noopener">MIT CSAIL</a> with
+          <a href="https://cdfg.mit.edu/wojciech" target="_blank" rel="noopener">Prof. Wojciech Matusik</a>
+          and at Harvard SEAS with
           <a href="https://hankyang.seas.harvard.edu/" target="_blank" rel="noopener">Prof. Heng Yang</a>.
-          I also work closely with
-          <a href="https://yilundu.github.io/" target="_blank" rel="noopener">Prof. Yilun Du</a>.
           During the 2025&ndash;26 academic year, I was a visiting undergraduate student at Harvard University
           and a cross-registered student at MIT.
         </p>
       </div>
       <div class="intro__photo">
         <!-- EDIT: replace assets/img/profile.jpg with your own photo (square works best) -->
-        <img src="assets/img/profile.jpg" alt="Portrait of Hangxing Zhang"
+        <img src="assets/img/profile.jpg?v=20261218d" alt="Portrait of Hangxing Zhang"
              onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22220%22 height=%22220%22%3E%3Crect width=%22220%22 height=%22220%22 fill=%22%23eeeeee%22/%3E%3Ctext x=%2250%25%22 y=%2252%25%22 font-family=%22sans-serif%22 font-size=%2215%22 fill=%22%23999999%22 text-anchor=%22middle%22%3Eyour photo%3C/text%3E%3C/svg%3E';" />
       </div>
       <!-- full-width part of the intro, below the photo -->
       <div class="intro__text intro__more">
         <p>
-          My goal is to build robots that perceive and act in the physical world as skillfully as humans do,
-          by tightly coupling touch, vision, and learning. My current interests include:
+          I study how robots can learn dexterous manipulation skills that generalize by grounding perception and action in physical interaction.
         </p>
         <!-- EDIT each research interest -->
         <ul class="plain">
-          <li><span class="hl">Dexterous manipulation</span> &mdash; contact-rich, multi-fingered manipulation with real robot hands.</li>
-          <li><span class="hl">Tactile sensing</span> &mdash; using high-resolution touch to perceive contact and guide action.</li>
-          <li><span class="hl">3D vision for robotics</span> &mdash; geometry-grounded perception, from calibration to scene understanding.</li>
-          <li><span class="hl">Robot learning</span> &mdash; scalable policies learned from human and robot demonstrations.</li>
+          <li><span class="hl">Robot dynamics and geometry</span> &mdash; physics-grounded actuator models and geometric perception for manipulation.</li>
+          <li><span class="hl">Contact-rich sensing and data collection</span> &mdash; capturing human demonstrations with synchronized vision, touch, and hand motion.</li>
+          <li><span class="hl">Adaptive manipulation policies</span> &mdash; using multimodal feedback to adapt actions to changing contact conditions.</li>
         </ul>
-        <p class="callout">I am applying for PhD programs starting Fall 2027.</p>
+        <p class="callout">I am applying to PhD programs in the U.S. for Fall 2027!</p>
         <!-- EDIT: links. Delete any you don't use. -->
         <p class="links">
           <!-- icon links; each icon is an inline SVG so no icon font is needed -->
@@ -207,6 +203,21 @@
       </div>
 
       <div class="pub">
+        <div class="pub__thumb pub__thumb--contain">
+          <img src="assets/img/fig_ndm_gym_poster.webp" alt="Two humanoid robots in an NDM Gym simulation">
+        </div>
+        <div class="pub__body">
+          <span class="pub__title">NDM Gym: Neural Dynamics Modeling Gym</span>
+          <span class="pub__authors">NDM Gym Contributors</span>
+          <span class="pub__venue">Open-source software, 2026</span>
+          <span>Developing in-hand cube reorientation tasks for the Wuji Hand 2.</span>
+          <span class="pub__links">
+            <a href="https://frank-zy-dou.github.io/ndm-gym/">Documentation</a> / <a href="https://github.com/Frank-ZY-Dou/ndm-gym">Code</a> / <a href="https://huggingface.co/frankzydou/ndm-gym">Model Weights</a>
+          </span>
+        </div>
+      </div>
+
+      <div class="pub">
         <div class="pub__thumb">
           <img src="assets/img/fig_DiffAfford.png" alt="Diffusion affordance teaser">
         </div>
@@ -266,9 +277,9 @@
         </div>
         <div class="exp__body">
           <h3 class="exp__name">Harvard SEAS</h3>
-          <div class="exp__meta"><span>Cambridge, MA, USA</span><span>2026.07 &ndash; Present</span></div>
-          <p><b>Research Intern</b> at the Computational Robotics Group &amp; Embodied Minds Lab</p>
-          <p>Advisor: <a href="https://hankyang.seas.harvard.edu/" target="_blank" rel="noopener">Prof. Heng Yang</a> &middot; Working closely with <a href="https://yilundu.github.io/" target="_blank" rel="noopener">Prof. Yilun Du</a></p>
+          <div class="exp__meta"><span>Cambridge, MA, USA</span><span>2026.07 &ndash; 2026.10</span></div>
+          <p><b>Research Intern</b> at the Computational Robotics Group</p>
+          <p>Advisor: <a href="https://hankyang.seas.harvard.edu/" target="_blank" rel="noopener">Prof. Heng Yang</a></p>
         </div>
       </div>
       <div class="exp">
@@ -277,7 +288,7 @@
         </div>
         <div class="exp__body">
           <h3 class="exp__name">MIT CSAIL</h3>
-          <div class="exp__meta"><span>Cambridge, MA, USA</span><span>2025.11 &ndash; Present</span></div>
+          <div class="exp__meta"><span>Cambridge, MA, USA</span><span>2025.11 &ndash; 2026.09</span></div>
           <p><b>Research Intern</b> at the <a href="https://cdfg.mit.edu/" target="_blank" rel="noopener">Computational Design &amp; Fabrication Group</a></p>
           <p>Advisor: <a href="https://cdfg.mit.edu/wojciech" target="_blank" rel="noopener">Prof. Wojciech Matusik</a></p>
         </div>
